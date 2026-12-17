@@ -1,5 +1,7 @@
 # open_science_presentation_20240517
 
+[Go to the nicely rendered website](https://richelbilderbeek.github.io/open_science_presentation_20240517/).
+
  * Speaker: Richèl Bilderbeek
  * Date: 2024-05-17
  * Title: On publishing the analysis of exploratory research before having seen the data
